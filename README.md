@@ -56,6 +56,10 @@ GAMEPAD ONLY  ([Controls] GamepadOnly = true, or in the VR settings menu)
   both stick clicks = re-centre (hold = VR settings menu; the pad's stick / A / B work it). The game's rumble goes to
   the pad.
 
+<img width="320" height="320" alt="Untitled" src="https://github.com/user-attachments/assets/cb2a856f-8da2-48aa-9077-2e721e05ac06" />
+
+
+
 PICTURE
   Depth of field, motion blur and lens distortion are off in VR (options). [View] PixelArtLook = false turns the
   game's pixelated look off (sharper). Each eye keeps its own frame history in the game's renderer.
